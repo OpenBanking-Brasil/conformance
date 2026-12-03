@@ -1,0 +1,13 @@
+{
+	"api": "payments_v5.0.0",
+	"sd": "264467",
+	"well-known": "WellKnow: https://openbanking.api.santander.com.br/open-banking/security/v2/getnet/.well-known/openid-configuration",
+	"test_plan_uri": [
+		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=L8nfpJrAfqbhq\u0026public=true",
+		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=1KNkNIEkMsbOE\u0026public=true",
+		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=NPpQW1UEHjPHF\u0026public=true",
+		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=RWSW2oIopPG6X\u0026public=true",
+		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=YU9LT4NtRg4DU\u0026public=true",
+		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=wvnXRsf4ClFQs\u0026public=true"
+	]
+}
