@@ -1,0 +1,8 @@
+{
+	"api": "personal_v2.3.0",
+	"sd": "266388",
+	"well-known": "https://openbanking-hml.max.com.br/.well-known/openid-configuration",
+	"test_plan_uri": [
+		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=dZO9gWygf8BxS\u0026public=true"
+	]
+}
