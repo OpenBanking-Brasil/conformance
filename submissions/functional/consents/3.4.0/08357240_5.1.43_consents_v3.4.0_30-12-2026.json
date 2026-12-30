@@ -1,0 +1,8 @@
+{
+	"api": "consents_v3.4.0",
+	"sd": "274738",
+	"well-known": "https://openfinance.carrefoursolucoes.com.br/samsclub/.well-known/openid-configuration\r\n\r\n",
+	"test_plan_uri": [
+		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=5slTbg2F4Vo8b\u0026public=true"
+	]
+}
