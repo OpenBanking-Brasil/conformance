@@ -1,0 +1,8 @@
+{
+	"api": "ciba_v2.1.0",
+	"sd": "274730",
+	"well-known": "https://openfinance.carrefoursolucoes.com.br/carrefour/.well-known/openid-configuration",
+	"test_plan_uri": [
+		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=HuxZazTtAkUCI\u0026public=true"
+	]
+}
