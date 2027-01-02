@@ -3,6 +3,7 @@
 	"sd": "274634",
 	"well-known": "https://api.dev.2ka9mr3c.sandbox.fsapps.app/orgs/crefisa/.well-known/openid-configuration",
 	"test_plan_uri": [
-		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=jLsIW4Ad64Vkp\u0026public=true"
+		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=jLsIW4Ad64Vkp\u0026public=true",
+		"https://web.conformance.directory.openbankingbrasil.org.br/plan-detail.html?plan=a2ibYZ3fhGGYW\u0026public=true"
 	]
 }
